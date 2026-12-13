@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Сайт переехал — Альтовая домра: Pro Solo</title>
+  <meta name="description" content="Сайт фестиваля «Альтовая домра: Pro Solo» переехал на https://domraalt.org/">
+  <meta http-equiv="refresh" content="10; url=https://domraalt.org/">
+  <link rel="canonical" href="https://domraalt.org/">
+  <link rel="icon" href="https://domraalt.org/img/domra.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Roboto:wght@400;500;700&family=Sancreek&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --cream: #f6efe2;
+      --paper: #fffaf3;
+      --ink: #3a2a22;
+      --muted: #6d5648;
+      --red: #ce3022;
+      --red-deep: #a8241a;
+      --gold: #e28c16;
+      --line: rgba(206, 48, 34, 0.16);
+    }
+
+    * { box-sizing: border-box; }
+
+    html, body { height: 100%; }
+
+    body {
+      margin: 0;
+      min-height: 100%;
+      display: grid;
+      place-items: center;
+      padding: 28px 16px;
+      color: var(--ink);
+      font-family: "Roboto", "Segoe UI", sans-serif;
+      background:
+        radial-gradient(circle at 8% 12%, rgba(206, 48, 34, 0.09), transparent 26%),
+        radial-gradient(circle at 92% 88%, rgba(226, 140, 22, 0.16), transparent 30%),
+        radial-gradient(circle at 78% 8%, rgba(36, 110, 92, 0.08), transparent 24%),
+        var(--cream);
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      opacity: 0.45;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140' viewBox='0 0 140 140'%3E%3Cg fill='none' stroke='%23ce3022' stroke-opacity='0.18' stroke-width='1.2'%3E%3Ccircle cx='24' cy='24' r='3'/%3E%3Cpath d='M24 14v6M24 28v6M14 24h6M28 24h6'/%3E%3Ccircle cx='104' cy='96' r='2.4'/%3E%3Cpath d='M104 88v5M104 99v5M96 96h5M107 96h5'/%3E%3C/g%3E%3C/svg%3E");
+    }
+
+    .card {
+      position: relative;
+      width: min(560px, 100%);
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 28px;
+      overflow: hidden;
+      box-shadow:
+        0 0 0 7px rgba(255, 250, 243, 0.72),
+        0 0 0 8px rgba(226, 140, 22, 0.38),
+        0 28px 70px rgba(92, 42, 18, 0.16);
+    }
+
+    .hero {
+      background: #f4e2c4;
+      padding: 18px 18px 0;
+    }
+
+    .hero img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 16px;
+    }
+
+    .fallback {
+      padding: 28px 12px 8px;
+      text-align: center;
+    }
+
+    .mark {
+      margin: 0;
+      font-family: "Pacifico", Georgia, serif;
+      font-size: clamp(28px, 6vw, 40px);
+      font-weight: 400;
+      color: #e25a22;
+      line-height: 1;
+    }
+
+    .mark span {
+      display: block;
+      margin-top: 8px;
+      font-family: "Sancreek", Georgia, serif;
+      font-size: 15px;
+      letter-spacing: 0.28em;
+      color: var(--gold);
+    }
+
+    .body {
+      padding: 26px 28px 28px;
+      text-align: center;
+    }
+
+    .eyebrow {
+      margin: 0 0 8px;
+      color: var(--gold);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(30px, 6vw, 40px);
+      line-height: 1.15;
+      letter-spacing: -0.03em;
+    }
+
+    .lead {
+      margin: 12px auto 0;
+      max-width: 42ch;
+      color: var(--muted);
+      font-size: 17px;
+      line-height: 1.6;
+    }
+
+    .lead a {
+      color: var(--red);
+      font-weight: 700;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 3px;
+    }
+
+    .status {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+      margin: 24px 0 18px;
+    }
+
+    .ring {
+      --p: 100%;
+      width: 72px;
+      height: 72px;
+      flex: 0 0 auto;
+      border-radius: 50%;
+      background: conic-gradient(var(--red) var(--p), #f0e0cc 0);
+      display: grid;
+      place-items: center;
+      animation: drain 10s linear forwards;
+    }
+
+    .ring b {
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      background: var(--paper);
+      display: grid;
+      place-items: center;
+      color: var(--red);
+      font-size: 24px;
+      font-weight: 700;
+    }
+
+    .status p {
+      margin: 0;
+      text-align: left;
+      color: var(--ink);
+      font-size: 16px;
+      font-weight: 500;
+      line-height: 1.4;
+    }
+
+    .status small {
+      display: block;
+      margin-top: 2px;
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 400;
+    }
+
+    .cta {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
+      min-height: 52px;
+      padding: 14px 22px;
+      border-radius: 999px;
+      background: var(--red);
+      color: #fff;
+      font: inherit;
+      font-size: 17px;
+      font-weight: 700;
+      text-decoration: none;
+      box-shadow: 0 12px 24px rgba(206, 48, 34, 0.28);
+      transition: background 0.18s ease, transform 0.18s ease;
+    }
+
+    .cta:hover {
+      background: var(--red-deep);
+      transform: translateY(-1px);
+    }
+
+    .cta:focus-visible {
+      outline: 3px solid var(--gold);
+      outline-offset: 3px;
+    }
+
+    .path {
+      margin: 16px 0 0;
+      color: var(--muted);
+      font-size: 13px;
+      letter-spacing: 0.02em;
+    }
+
+    .path strong { color: var(--ink); font-weight: 700; }
+
+    @property --p {
+      syntax: "<percentage>";
+      inherits: false;
+      initial-value: 100%;
+    }
+
+    @keyframes drain {
+      to { --p: 0%; }
+    }
+
+    @media (max-width: 480px) {
+      .body { padding: 22px 18px 22px; }
+      .status {
+        flex-direction: column;
+        gap: 10px;
+      }
+      .status p {
+        text-align: center;
+        font-size: 15px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .ring { animation: none; }
+      .cta { transition: none; }
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <div class="hero">
+      <img src="https://domraalt.org/img/banner.jpeg" alt="Афиша фестиваля «Альтовая домра: Pro Solo»" onerror="this.remove(); this.parentElement.querySelector('.fallback').hidden = false;">
+      <div class="fallback" hidden>
+        <p class="mark">Альтовая домра<span>PRO SOLO</span></p>
+      </div>
+    </div>
+    <div class="body">
+      <p class="eyebrow">Первый всероссийский фестиваль</p>
+      <h1>Сайт переехал</h1>
+      <p class="lead">
+        Фестиваль «Альтовая домра: Pro Solo» теперь открывается по новому адресу.
+        Через несколько секунд вы окажетесь на
+        <a href="https://domraalt.org/">domraalt.org</a>.
+      </p>
+      <div class="status">
+        <div class="ring" aria-hidden="true"><b id="count">10</b></div>
+        <p><span id="status">Перенаправление через 10 секунд</span><small>Можно перейти сразу</small></p>
+      </div>
+      <a class="cta" href="https://domraalt.org/">Перейти на новый сайт</a>
+      <p class="path"><strong>domraalt.ru</strong> → <strong>domraalt.org</strong></p>
+    </div>
+  </main>
+  <script>
+    (function () {
+      var target = "https://domraalt.org/";
+      var left = 10;
+      var count = document.getElementById("count");
+      var status = document.getElementById("status");
+
+      function word(n) {
+        var n10 = n % 10;
+        var n100 = n % 100;
+        if (n10 === 1 && n100 !== 11) return "секунду";
+        if (n10 >= 2 && n10 <= 4 && (n100 < 12 || n100 > 14)) return "секунды";
+        return "секунд";
+      }
+
+      function tick() {
+        left -= 1;
+        if (left <= 0) {
+          count.textContent = "0";
+          status.textContent = "Открываем новый сайт";
+          window.location.replace(target);
+          return;
+        }
+        count.textContent = String(left);
+        status.textContent = "Перенаправление через " + left + " " + word(left);
+        window.setTimeout(tick, 1000);
+      }
+
+      window.setTimeout(tick, 1000);
+    })();
+  </script>
+</body>
+</html>
